@@ -1,0 +1,243 @@
+:root {
+  --aq-creme: #f8f4e9;
+  --aq-grafite: #282828;
+  --aq-carne: #842a21;
+  --aq-taupe: #918676;
+  --aq-areia: #e4ded4;
+  --aq-x: var(--offset-x, 30px);
+  --aq-ease: cubic-bezier(.25, .25, 0, 1);
+}
+
+/* O logotipo pequeno do template é um SVG com "PRO meat"; trocamos pelo nome da casa. */
+.header-logo svg { display: none; }
+.header-logo::after {
+  content: "tapajós";
+  font-family: "Helois Ext", sans-serif;
+  font-size: 22px;
+  letter-spacing: -.05em;
+  line-height: .8;
+  text-transform: lowercase;
+}
+.pro-word { white-space: nowrap; }
+
+.aq-root {
+  background: var(--aq-creme);
+  color: var(--aq-grafite);
+  font-family: SuisseIntl, system-ui, sans-serif;
+  position: relative;
+  z-index: 2;
+}
+.aq-root *, .aq-zap * { box-sizing: border-box; }
+
+.aq-caption {
+  display: inline-block;
+  font-family: Helois, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .3em;
+  text-transform: uppercase;
+}
+.aq-titulo {
+  font-family: Roslindale, Georgia, serif;
+  font-size: clamp(36px, 4.4vw, 76px);
+  font-weight: 400;
+  letter-spacing: -.02em;
+  line-height: 1.08; /* .95 fazia o til e a cedilha (Ã, Ç) encostarem na linha de cima */
+  margin: 18px 0 0;
+  text-transform: uppercase;
+}
+.aq-script {
+  color: var(--aq-taupe);
+  display: inline-block;
+  font-family: Verbena, cursive;
+  font-size: clamp(26px, 2.4vw, 40px);
+  margin-top: 10px;
+  transform: rotate(-4deg);
+}
+
+.aq-sec { padding: clamp(80px, 10vw, 160px) var(--aq-x); }
+.aq-sec--escuro { background: var(--aq-grafite); color: var(--aq-creme); }
+.aq-sec--areia { background: var(--aq-areia); }
+.aq-sec--carne { background: var(--aq-carne); color: var(--aq-creme); }
+.aq-sec--escuro .aq-script, .aq-sec--carne .aq-script { color: var(--aq-taupe); }
+
+.aq-head {
+  border-top: 2px solid currentColor;
+  display: grid;
+  gap: 0 40px;
+  grid-template-columns: 1fr 2fr;
+  margin-bottom: clamp(40px, 5vw, 80px);
+  padding-top: 20px;
+}
+.aq-head .aq-titulo { grid-column: 2; grid-row: 1 / span 2; margin: 0; }
+.aq-head .aq-script { align-self: end; justify-self: start; }
+
+.aq-btn {
+  align-items: center;
+  border: 1.5px solid currentColor;
+  border-radius: 999px;
+  color: inherit;
+  display: inline-flex;
+  font-family: "Helois Ext", sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  justify-content: center;
+  letter-spacing: .2em;
+  min-height: 46px;
+  padding: 0 26px;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: background .3s var(--aq-ease), color .3s var(--aq-ease), border-color .3s var(--aq-ease);
+  white-space: nowrap;
+}
+.aq-btn:hover { color: var(--aq-creme); background: var(--aq-grafite); border-color: var(--aq-grafite); }
+.aq-sec--escuro .aq-btn:hover, .aq-sec--carne .aq-btn:hover { background: var(--aq-creme); border-color: var(--aq-creme); color: var(--aq-grafite); }
+.aq-btn--dark { background: var(--aq-grafite); border-color: var(--aq-grafite); color: var(--aq-creme); }
+.aq-btn--dark:hover { background: var(--aq-carne); border-color: var(--aq-carne); }
+.aq-btn--carne { background: var(--aq-carne); border-color: var(--aq-carne); color: var(--aq-creme); width: 100%; }
+.aq-btn--carne:hover { background: var(--aq-grafite); border-color: var(--aq-grafite); }
+.aq-btn--claro { background: var(--aq-creme); border-color: var(--aq-creme); color: var(--aq-carne); }
+
+.aq-preco { font-family: Roslindale, Georgia, serif; font-size: 28px; letter-spacing: -.02em; white-space: nowrap; }
+.aq-preco small { font-family: Helois, sans-serif; font-size: 11px; letter-spacing: .15em; margin-left: 4px; }
+
+/* faixa rolando */
+.aq-faixa { background: var(--aq-carne); color: var(--aq-creme); overflow: hidden; padding: 18px 0; }
+.aq-faixa__trilho { animation: aq-faixa 40s linear infinite; display: flex; width: max-content; }
+.aq-faixa span { font-family: "Helois Ext", sans-serif; font-size: clamp(28px, 3vw, 48px); letter-spacing: -.05em; padding: 0 28px; text-transform: lowercase; white-space: nowrap; }
+.aq-faixa i { align-self: center; color: var(--aq-taupe); font-style: normal; }
+@keyframes aq-faixa { to { transform: translateX(-50%); } }
+
+/* vitrine */
+.aq-grid { display: grid; gap: 2px; grid-template-columns: repeat(3, 1fr); }
+.aq-card { background: #fff9ee; display: flex; flex-direction: column; padding: 20px 20px 24px; position: relative; }
+.aq-card__img { aspect-ratio: 3 / 2; margin: -20px -20px 20px; overflow: hidden; }
+.aq-card__img img { display: block; height: 100%; object-fit: cover; transition: transform 1s var(--aq-ease); width: 100%; }
+.aq-card:hover .aq-card__img img { transform: scale(1.06); }
+.aq-tag { background: var(--aq-creme); border-radius: 999px; font-family: Helois, sans-serif; font-size: 10px; font-weight: 700; left: 20px; letter-spacing: .2em; padding: 7px 12px; position: absolute; text-transform: uppercase; top: 20px; }
+.aq-card__nome { font-family: Roslindale, Georgia, serif; font-size: clamp(28px, 2.4vw, 40px); font-weight: 400; letter-spacing: -.02em; margin: 0 0 10px; text-transform: uppercase; }
+.aq-card__dica { color: #5d564c; font-size: 15px; line-height: 1.4; margin: 0 0 24px; max-width: 34ch; }
+.aq-card__base { align-items: center; display: flex; justify-content: space-between; margin-top: auto; }
+.aq-nota { color: var(--aq-taupe); font-size: 13px; margin: 24px 0 0; }
+
+/* kits */
+.aq-kits { display: grid; gap: 20px; grid-template-columns: repeat(3, 1fr); }
+.aq-kit { border: 1.5px solid rgba(248, 244, 233, .35); display: flex; flex-direction: column; padding: 32px; position: relative; }
+.aq-kit.is-destaque { background: var(--aq-creme); border-color: var(--aq-creme); color: var(--aq-grafite); }
+.aq-kit.is-destaque .aq-btn:hover { background: var(--aq-carne); border-color: var(--aq-carne); color: var(--aq-creme); }
+.aq-kit__selo { background: var(--aq-carne); border-radius: 999px; color: var(--aq-creme); font-family: Helois, sans-serif; font-size: 10px; font-weight: 700; letter-spacing: .2em; padding: 7px 12px; position: absolute; right: 24px; text-transform: uppercase; top: -14px; }
+.aq-kit__nome { font-family: "Helois Ext", sans-serif; font-size: clamp(34px, 3vw, 52px); font-weight: 400; letter-spacing: -.06em; line-height: 1; margin: 16px 0 24px; text-transform: lowercase; }
+.aq-kit ul { list-style: none; margin: 0 0 36px; padding: 0; }
+.aq-kit li { border-top: 1px solid rgba(145, 134, 118, .4); font-size: 16px; padding: 12px 0; }
+.aq-kit__base { align-items: center; display: flex; gap: 16px; justify-content: space-between; margin-top: auto; }
+
+/* calculadora */
+.aq-calc { display: grid; gap: 60px; grid-template-columns: 1fr 1fr; }
+.aq-calc__texto p { font-size: 18px; line-height: 1.45; margin: 28px 0 0; max-width: 36ch; }
+.aq-calc__form { background: var(--aq-creme); padding: clamp(24px, 3vw, 44px); }
+.aq-campo { align-items: center; border-bottom: 1px solid var(--aq-areia); display: flex; gap: 16px; justify-content: space-between; padding: 16px 0; }
+.aq-campo > span { font-family: Helois, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: .25em; text-transform: uppercase; }
+.aq-step { align-items: center; display: flex; gap: 6px; }
+.aq-step button { background: none; border: 1.5px solid var(--aq-grafite); border-radius: 50%; color: var(--aq-grafite); cursor: pointer; font-size: 20px; height: 40px; line-height: 1; transition: background .2s, color .2s; width: 40px; }
+.aq-step button:hover { background: var(--aq-grafite); color: var(--aq-creme); }
+.aq-step output { font-family: Roslindale, Georgia, serif; font-size: 30px; min-width: 56px; text-align: center; }
+.aq-opcoes { display: flex; gap: 6px; }
+.aq-opcoes input { opacity: 0; pointer-events: none; position: absolute; }
+.aq-opcoes span { border: 1.5px solid var(--aq-grafite); border-radius: 999px; cursor: pointer; display: inline-block; font-size: 14px; padding: 9px 14px; transition: background .2s, color .2s; }
+.aq-opcoes input:checked + span { background: var(--aq-grafite); color: var(--aq-creme); }
+.aq-resultado { padding-top: 24px; }
+.aq-total { align-items: baseline; display: flex; justify-content: space-between; }
+.aq-total strong { color: var(--aq-carne); font-family: "Helois Ext", sans-serif; font-size: clamp(48px, 5vw, 80px); font-weight: 400; letter-spacing: -.06em; }
+.aq-resultado ul { list-style: none; margin: 12px 0 28px; padding: 0; }
+.aq-resultado li { border-top: 1px dashed rgba(145, 134, 118, .6); display: flex; font-size: 16px; justify-content: space-between; padding: 10px 0; }
+.aq-resultado li.is-extra { color: var(--aq-taupe); }
+
+/* como funciona */
+.aq-passos { display: grid; gap: 40px; grid-template-columns: repeat(3, 1fr); }
+.aq-passo { border-top: 1.5px solid var(--aq-grafite); padding-top: 24px; }
+.aq-passo__n { color: var(--aq-carne); font-family: "Helois Ext", sans-serif; font-size: clamp(64px, 7vw, 120px); letter-spacing: -.07em; line-height: .9; }
+.aq-passo h3 { font-family: Roslindale, Georgia, serif; font-size: 30px; font-weight: 400; margin: 20px 0 12px; text-transform: uppercase; }
+.aq-passo p { color: #5d564c; font-size: 16px; line-height: 1.45; margin: 0; max-width: 32ch; }
+.aq-selos { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; margin: clamp(48px, 6vw, 90px) 0 0; padding: 0; }
+.aq-selos li { border: 1.5px solid var(--aq-grafite); border-radius: 999px; font-family: Helois, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: .2em; padding: 14px 22px; text-transform: uppercase; }
+
+/* visite */
+.aq-visite { align-items: end; display: grid; gap: 60px; grid-template-columns: 1.4fr 1fr; }
+.aq-endereco { font-size: 20px; margin: 28px 0 32px; }
+.aq-acoes { display: flex; flex-wrap: wrap; gap: 10px; }
+.aq-horario { margin: 0; }
+.aq-horario div { border-top: 1px solid rgba(248, 244, 233, .4); display: flex; justify-content: space-between; padding: 16px 0; }
+.aq-horario dt { font-family: Helois, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
+.aq-horario dd { font-family: Roslindale, Georgia, serif; font-size: 24px; margin: 0; }
+
+/* botão flutuante */
+.aq-zap {
+  align-items: center;
+  background: var(--aq-carne);
+  border-radius: 999px;
+  bottom: 24px;
+  box-shadow: 0 10px 30px rgba(40, 40, 40, .25);
+  color: var(--aq-creme);
+  display: flex;
+  font-family: "Helois Ext", sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  gap: 10px;
+  letter-spacing: .15em;
+  padding: 14px 22px 14px 16px;
+  position: fixed;
+  right: 24px;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: transform .3s var(--aq-ease), background .3s;
+  z-index: 50;
+}
+.aq-zap:hover { background: var(--aq-grafite); transform: translateY(-3px); }
+.aq-zap svg { height: 24px; width: 24px; }
+
+/* entrada suave */
+.aq-reveal { opacity: 0; transform: translateY(40px); transition: opacity 1s var(--aq-ease), transform 1s var(--aq-ease); }
+.aq-reveal.is-in { opacity: 1; transform: none; }
+.aq-grid .aq-reveal:nth-child(3n + 2), .aq-kits .aq-reveal:nth-child(2), .aq-passos .aq-reveal:nth-child(2) { transition-delay: .1s; }
+.aq-grid .aq-reveal:nth-child(3n), .aq-kits .aq-reveal:nth-child(3), .aq-passos .aq-reveal:nth-child(3) { transition-delay: .2s; }
+
+@media (max-width: 1199px) {
+  .aq-grid { grid-template-columns: repeat(2, 1fr); }
+  .aq-kits { grid-template-columns: 1fr; }
+  .aq-calc, .aq-visite { grid-template-columns: 1fr; }
+}
+@media (max-width: 767px) {
+  .aq-head { grid-template-columns: 1fr; }
+  .aq-head .aq-titulo { grid-column: 1; grid-row: auto; margin-top: 16px; }
+  .aq-grid, .aq-passos { grid-template-columns: 1fr; }
+  .aq-campo { align-items: flex-start; flex-direction: column; }
+  .aq-zap span { display: none; }
+  .aq-zap { padding: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .aq-faixa__trilho { animation: none; }
+  .aq-reveal { opacity: 1; transform: none; transition: none; }
+}
+
+/* Fonte cursiva com acentos: a Verbena original não tem ç, ã, ó, ê etc. e caía numa fonte diferente. */
+@font-face {
+  font-family: Verbena;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/acougue/fonts/caveat-latin-ext.woff2) format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: Verbena;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/acougue/fonts/caveat-latin.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Botão do WhatsApp sai de cena sobre o rodapé, para não cobrir telefone e copyright. */
+.aq-zap { transition: transform .3s var(--aq-ease), background .3s, opacity .3s; }
+.aq-zap--oculto { opacity: 0; pointer-events: none; transform: translateY(16px); }
+
+/* O "j" de "jós" tem descendente e encostava no botão "Fazer pedido" do rodapé. */
+.footer-meat-word { margin-bottom: clamp(16px, 2.4vw, 40px); }

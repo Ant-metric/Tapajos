@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 392 392" width="392" height="392" role="img" aria-label="Gado terminado a grão">
+  <defs>
+    <path id="arco-topo" d="M 68,196 A 128,128 0 0 1 324,196"/>
+    <path id="arco-base" d="M 46,196 A 150,150 0 0 0 346,196"/>
+  </defs>
+  <circle cx="196" cy="196" r="193" fill="none" stroke="#8a7d6e" stroke-width="3"/>
+  <circle cx="196" cy="196" r="171" fill="none" stroke="#e3dfd8" stroke-width="2"/>
+  <circle cx="70" cy="196" r="7" fill="#8a7d6e"/>
+  <circle cx="322" cy="196" r="7" fill="#8a7d6e"/>
+  <g font-family="'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="32" letter-spacing="10" fill="#8a7d6e" text-anchor="middle">
+    <text><textPath href="#arco-topo" startOffset="50%">TERMINADO</textPath></text>
+    <text><textPath href="#arco-base" startOffset="50%">A GRÃO</textPath></text>
+  </g>
+  <g fill="#8a7d6e" transform="translate(196 196)">
+    <g stroke="#8a7d6e" stroke-width="5" stroke-linecap="round">
+      <path d="M-22 -26V-60M-11 -26V-70M0 -26V-74M11 -26V-70M22 -26V-60" fill="none"/>
+      <path d="M0 4V46" fill="none"/>
+    </g>
+    <ellipse cx="-17" cy="-6" rx="9" ry="19" transform="rotate(-32 -17 -6)"/>
+    <ellipse cx="17" cy="-6" rx="9" ry="19" transform="rotate(32 17 -6)"/>
+    <ellipse cx="-17" cy="18" rx="9" ry="19" transform="rotate(-38 -17 18)"/>
+    <ellipse cx="17" cy="18" rx="9" ry="19" transform="rotate(38 17 18)"/>
+    <ellipse cx="0" cy="-12" rx="8" ry="18"/>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+html = open("TAPAJOS.html", encoding="utf-8", errors="replace").read()
+i = html.find('id="__NEXT_DATA__"')
+print("next", i)
+if i < 0:
+    i = html.find("__NEXT_DATA__")
+print("next2", i)
+print(html[i:i+1500])
+print("\n\n---- popup ----")
+j = html.find("cow-popup__products")
+print(html[j:j+2500])

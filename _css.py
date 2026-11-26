@@ -1,0 +1,13 @@
+css = open(r"TAPAJOS_files/8b4aefaced925454.css", encoding="utf-8", errors="replace").read()
+print("len", len(css))
+# fonts and colors near start
+print(css[:2500])
+print("\n\n---- pro-word ----")
+i = css.find(".pro-word")
+print(css[i:i+600])
+print("\n\n---- meat-word ----")
+i = css.find(".meat-word")
+print(css[i:i+500])
+print("\n\n---- body color ----")
+i = css.find("body{")
+print(css[i:i+400])

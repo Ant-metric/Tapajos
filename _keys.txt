@@ -1,0 +1,391 @@
+ABOUT
+  RU: О нас
+  EN: About
+
+FORM_POPUP_1
+  RU: Если вы хотите узнать больше о бренде Promeat, заполните форму
+  EN: If you want to learn more about the Promeat brand, please fill out the form
+
+FORM_POPUP_2
+  RU: будет интересно
+  EN: It will be interesting
+
+FORM_POPUP_NAME
+  RU: Имя
+  EN: Name
+
+FORM_POPUP_PHONE
+  RU: Телефон
+  EN: Phone
+
+FORM_POPUP_AGREE
+  RU: Согласен на обработку
+  EN: I agree to the processing of
+
+FORM_POPUP_AGREE_LINK
+  RU: персональных данных
+  EN: personal data
+
+FORM_POPUP_BUTTON
+  RU: Отправить
+  EN: Send
+
+COW_SECTION_1
+  RU: Голубое небо, зелёные луга, родниковая вода. Наши бычки живут свободно и без стресса.
+  EN: Blue sky, green meadows, spring water. Our bulls live freely and without stress.
+
+COW_SECTION_2
+  RU: С заботой ухаживаем за животными, внимательно следим за их здоровьем и тщательно контролируем питание. Благодаря этому наша мраморная говядина экологически чистая и такая сочная.
+  EN: We carefully take care of the animals, closely monitor their health, and meticulously control their diet. As a result, our marbled beef is ecologically clean and incredibly tender.
+
+COW_SECTION_3
+  RU: Следим за стандартами качества на каждом этапе производства.
+  EN: We ensure quality standards at every stage of production.
+
+COW_SECTION_4
+  RU: с заботой о клиенте
+  EN: Caring for the customer
+
+COW_SECTION_5
+  RU: Чтобы каждый стейк от PROmeat был идеальным, мы объединяем фермы, бойни и производства в единую экосистему. На всех этапах с нами работают люди, которые являются экспертами в своей нише и предлагают уникальный продукт.
+  EN: To ensure that every steak from PROmeat is perfect, we unite farms, slaughterhouses, and production facilities into a single ecosystem. At every stage, we work with experts in their field who offer a unique product.
+
+COW_SECTION_6
+  RU: Именно благодаря высочайшим стандартам качества и тщательному контролю у нас получается отборная мраморная говядина премиум-класса. Всё для того, чтобы насладиться её совершенным вкусом.
+  EN: It is precisely due to the highest quality standards and meticulous control that we produce premium-grade marbled beef. Everything is done to ensure you can enjoy its perfect taste.
+
+COW_SECTION_7
+  RU: Объединяем лучшее
+  EN: We combine the best
+
+COW_SECTION_8
+  RU: Идеальный стейк в каждой тарелке
+  EN: The perfect steak on every plate
+
+COW_SECTION_9
+  RU: ответственность. эффективность.
+  EN: responsibility. efficiency.
+
+HORECA_SECTION_1
+  RU: идеально для кулинарных шедевров
+  EN: perfect for culinary masterpieces
+
+HORECA_SECTION_2
+  RU: от профессионалов для ресторанов
+  EN: made by experts for experts
+
+HORECA_SECTION_3
+  RU: Идеально для кулинарных шедевров
+  EN: Perfect for culinary creations
+
+HORECA_SECTION_4
+  RU: Лучшие стейки </br> для вашего ресторана
+  EN: The best steaks </br> for your restaurant
+
+HORECA_SECTION_5
+  RU: Мы не просто работаем с мясом, а знаем все тонкости процесса до мельчайших деталей и точно понимаем, что нужно ресторанам.
+  EN: We don&#39;t just work with meat; we know every detail of the process and fully understand what restaurants need.
+
+HORECA_SECTION_6
+  RU: Уже более 10 лет совмещаем инновационный подход с проверенными методами, учитывая взыскательный вкус каждого клиента. Поэтому наша мраморная говядина совершенна и за ней хочется возвращаться снова и снова.
+  EN: For over 10 years, we have combined an innovative approach with proven methods, catering to the refined taste of every customer. That’s why our marbled beef is perfect and keeps you coming back for more.
+
+HORECA_SECTION_7
+  RU: оставить заявку
+  EN: make a request
+
+HORECA_SECTION_8
+  RU: знаем все тонкости<br />процесса работы <br />в индустрии
+  EN: we know all the intricacies <br /> of the working process <br /> in the industry
+
+MISSION_SECTION_1
+  RU: Работаем с лучшими фермерами России
+  EN: We work with the best farmers
+
+MISSION_SECTION_2
+  RU: У нас нет собственных пастбищ и производств, но мы находим по всей стране те, которые соответствуют самым высоким стандартам качества.
+  EN: We do not have our own pastures and production facilities, but we find those across the country that meet the highest quality standards.
+
+MISSION_SECTION_4
+  RU: Нам важна любая мелочь – вплоть до макро- и микро состава почвы, на которой пасётся скот, ведь всё это влияет на то, как растут бычки.
+  EN: Every detail matters to us – from the macro- and micro-composition of the soil where the cattle graze, as it all influences how the bulls grow.
+
+MISSION_SECTION_5
+  RU: Благодаря этому мясо, которое мы получаем, имеет совершенный вкус и безупречную мраморность.
+  EN: This is why the meat we deliver has a perfect flavor and outstanding marbling.
+
+MISSION_SECTION_6
+  RU: наши фермы
+  EN: our farms
+
+MISSION_SECTION_7
+  RU: пышные пастбища. <br />спокойная обстановка
+  EN: lush pastures. <br />calm environment
+
+MISSION_SECTION_8
+  RU: с заботой
+  EN: with care
+
+PRODUCTION_SECTION_1
+  RU: Лучший выбор мраморной говядины премиум-класса
+  EN: The best choice of premium marbled beef
+
+PRODUCTION_SECTION_2
+  RU: Мы придерживаемся американской схемы разделки по NAMP. Благодаря этому, готовый продукт получается мягче и\xa0нежнее, его легче жевать.
+  EN: We follow the American NAMP cutting scheme. As a result, the finished product is softer and more tender, making it easier to chew.
+
+PRODUCTION_SECTION_3
+  RU: продукция
+  EN: products
+
+PRODUCTION_SECTION_4
+  RU: Идеальный вкус
+  EN: Perfect taste
+
+PRODUCTION_SECTION_5
+  RU: виды отрубов
+  EN: cuts of meat
+
+TRICK_SECTION_1
+  RU: Секреты приготовления идеального мяса от лучших шеф-поваров
+  EN: Secrets of preparing perfect meat from the best chefs
+
+TRICK_SECTION_2
+  RU: Приготовь сам
+  EN: Cook yourself
+
+TRICK_SECTION_3
+  RU: рецепты
+  EN: recipes
+
+FOOTER_1
+  RU: вкус. качество. эстетика.
+  EN: taste. quality. aesthetics.
+
+FOOTER_2
+  RU: Мраморная говядина от профессионалов
+  EN: Marbled beef from professionals
+
+FOOTER_3
+  RU: для профессионалов
+  EN: for professionals
+
+FOOTER_FORM_BUTTTON_1
+  RU: оставить заявку
+  EN: submit a request
+
+FOOTER_POLICY
+  RU: политика конфиденциальности
+  EN: privacy policy
+
+VIDEO_SECTION_1
+  RU: Работаем с лучшими фермерами России
+  EN: We work with the best farmers
+
+VIDEO_SECTION_2
+  RU: Знаем все нюансы работы с мясом до мельчайших подробностей
+  EN: We know all the nuances of working with meat down to the smallest details
+
+VIDEO_SECTION_3
+  RU: Мы были на месте покупателей и на месте продавцов, поэтому делаем такую мраморную говядину, какой не хватало нам самим.  Благодаря обширному опыту и глубоким знаниям, создаём продукт, который придётся по вкусу даже самому избирательному знатоку мяса.
+  EN: We have been both buyers and sellers, which is why we create marbled beef that we ourselves were missing. Thanks to our extensive experience and deep knowledge, we produce a product that will satisfy even the most discerning meat connoisseur.
+
+VIDEO_SECTION_4
+  RU: Экспертность
+  EN: Proficiency
+
+VIDEO_SECTION_5
+  RU: ответственность.<br />cознательность.
+  EN: responsibility.<br />conscientiousness.
+
+VIDEO_SECTION_6
+  RU: Профессионалы своего дела
+  EN: Professionals at what they do
+
+COW
+  RU: нажмите на бычка
+  EN: click on the bull
+
+ESTATE_1
+  RU: эстетика
+  EN: aesthetics
+
+ESTATE_2
+  RU: Гастрономический шедевр на вашей тарелке
+  EN: A gastronomic masterpiece on your plate
+
+TASTE_1
+  RU: Идеальная мраморность и нежность
+  EN: Perfect marbling and tenderness
+
+TASTE_2
+  RU: Изысканный вкус сочетается с прекрасной эстетикой
+  EN: Refined taste combines with beautiful aesthetics
+
+TASTE_3
+  RU: Для ценителей
+  EN: For true connoisseurs
+
+TASTE_4
+  RU: Не нужно переживать о качестве мяса, мы уже всё сделали за вас. Остаётся наслаждаться вкусом.
+  EN: No need to worry about the quality of the meat, we have done all the work for you. Just enjoy the taste.
+
+QUALITY_1
+  RU: Особый подход к откорму бычков, за которым следим лично
+  EN: A unique approach to feeding the cattle, which we personally monitor
+
+QUALITY_2
+  RU: вкус. качество. эстетика.
+  EN: taste. quality. aesthetics.
+
+QUALITY_3
+  RU: Контролируем каждый из этапов – от пастбища до тарелки
+  EN: We control every step – from pasture to plate
+
+QUALITY_4
+  RU: Для откорма бычков используем зерновую 200-дневную диету.
+  EN: We use a 200-day grain diet for fattening the cattle.
+
+QUALITY_5
+  RU: Правильно подобранная формула обеспечивает животных необходимыми питательными веществами, а их мясо становится идеально мраморным.
+  EN: The carefully selected formula provides the animals with essential nutrients, and their meat becomes perfectly marbled.
+
+QUALITY_6
+  RU: качество
+  EN: quality
+
+QUALITY_7
+  RU: совершенство
+  EN: perfection
+
+QUALITY_9
+  RU: Золотая диета
+  EN: Golden Diet
+
+MAGAZINE_1
+  RU: Премиальный бренд мраморной говядины
+  EN: Premium brand of high quality marbled beef
+
+MAGAZINE_2
+  RU: Эксперты выбирают PROmeat
+  EN: Popular choice among experts
+
+MAGAZINE_3
+  RU: подробнее в разделе о компании
+  EN: more details in About Us section
+
+MAGAZINE_4
+  RU: Сочная и нежная мраморная говядина
+  EN: The most aesthetically pleasing marbled beef
+
+MAGAZINE_5
+  RU: Премиальный бренд мраморной говядины
+  EN: Premium brand of high quality marbled beef
+
+MAGAZINE_6
+  RU: Безупречное
+  EN: pinnacle
+
+MAGAZINE_7
+  RU: качество\xa0
+  EN: of culinary
+
+MAGAZINE_8
+  RU: каждого стейка
+  EN: pleasure
+
+MAGAZINE_9
+  RU: только лучшее мясо
+  EN: only the best meat
+
+MAGAZINE_10
+  RU: Александр Зотов
+  EN: Alexander Zotov
+
+MAGAZINE_11
+  RU: Генеральный директор, <br />PROmeat
+  EN: CEO, <br />PROmeat
+
+MAGAZINE_12
+  RU: проверено
+  EN: verified
+
+EXPERTISE_1
+  RU: От профессионалов для профессионалов
+  EN: Made by experts for experts
+
+EXPERTISE_2
+  RU: Любим то, что делаем
+  EN: Experience. Skill. Love for buisness
+
+EXPERTISE_3
+  RU: Безграничный энтузиазм и преданность лучшим традициям приготовления мяса
+  EN: The culmanation of years of passion and dedication to the art of meat preparation
+
+EXPERTISE_4
+  RU: В основе нашего бренда – опыт профессионалов, которые знают все секреты выращивания скота, разделки мяса, упаковки и приготовления стейков. Они не просто работают с мясом, а были шеф-поварами и су-шефами, которые изучили тонкости процесса изнутри и снаружи, и точно знают, что нужно вашему ресторану.
+  EN: Our team of experienced artisans combine time-tested methods with innovative practices to ensure the pinnacle of beef excellence. 
+
+EXPERTISE_5
+  RU: Эксперты среди экспертов
+  EN: industry experts
+
+EXPERTISE_6
+  RU: экспертность
+  EN: expertise
+
+NOT_FOUND_1
+  RU: о нет. произошла ошибка
+  EN: oh no, an error occurred
+
+NOT_FOUND_2
+  RU: На этой странице стейк еще не достаточно готов. Вернись назад и подбери вкусный кусочек для себя.
+  EN: On this page, the steak is not quite done yet. Go back and choose a delicious piece for yourself.
+
+NOT_FOUND_3
+  RU: вернуться
+  EN: back
+
+COOKIE_1
+  RU: файлы cookie
+  EN: cookies files
+
+COOKIE_2
+  RU: Мы используем файлы cookie, чтобы обеспечить вам наилучшие впечатления. Используя наш веб-сайт, вы соглашаетесь с нашей 
+  EN: We use cookies to provide you with the best experience. By using our website, you agree to our 
+
+COOKIE_3
+  RU: Политикой использования файлов cookie.
+  EN: Cookie Policy.
+
+COOKIE_4
+  RU: Ок
+  EN: Ok
+
+HEADER_1
+  RU: вкус. качество.<br />эстетика.
+  EN: taste. quality.<br />aesthetics.
+
+HEADER_2
+  RU: Мраморная говядина от профессионалов
+  EN: Marbled beef from professionals
+
+HEADER_3
+  RU: для профессионалов
+  EN: for professionals
+
+HEADER_4
+  RU: Оставить заявку
+  EN: Submit a request
+
+PRELOADER
+  RU: любовь с первого укуса
+  EN: love at first bite
+
+TURN_DEVICE_1
+  RU: подсказка
+  EN: hint
+
+TURN_DEVICE_2
+  RU: переверните телефон <br />для лучшего экспириенса
+  EN: rotate your phone <br /> for a better experience
