@@ -366,6 +366,8 @@ def patch_html():
     d = re.sub(r'<link rel="(?:apple-touch-icon|icon|shortcut icon)"[^>]*>',
                "", d)
     d = d.replace("initial-scale=1, maximum-scale=1", "initial-scale=1")
+    # Preloads e favicon relativos: o navegador os pede antes do Service Worker (e do domínio raiz no GitHub Pages).
+    d = sub_once(d, "</head>", '<link rel="icon" type="image/svg+xml" href="./acougue/favicon.svg"></head>', "favicon relativo")
 
     # Sem isso o HTML continua em inglês, o React percebe a diferença e monta a página inteira de novo.
     ssr = os.path.join(ROOT, SSR)
@@ -401,6 +403,10 @@ def limpar_hosts():
         novo = re.sub(r'<link rel="preconnect" href="https://cdn\.promeat\.chipsa\.design/?"[^>]*>', "", d)
         for host in REMOTOS:
             novo = novo.replace(host, "")
+        if caminho.endswith(HTML):
+            # Preloads relativos (o navegador os pede antes do Service Worker); a Verbena foi trocada pela Caveat.
+            novo = re.sub(r'<link rel="preload" href="/fonts/verbena_normal\.woff2"[^>]*>', "", novo)
+            novo = re.sub(r'(<link rel="preload" href=")/(fonts/)', lambda m: m.group(1) + "./" + m.group(2), novo)
         if novo != d:
             with open(caminho, "w", encoding="utf-8", newline="") as f:
                 f.write(novo)
